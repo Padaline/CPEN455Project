@@ -9,3 +9,5 @@ wandb/
 released_dataset/
 bayes_inverse_probs*
 autograder/
+save_models
+ckpts

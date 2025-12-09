@@ -222,14 +222,15 @@ if __name__ == "__main__":
         shuffle=False
         )
     
-    optimizer = torch.optim.AdamW(model.parameters(), lr=1e-5)
+    optimizer = torch.optim.AdamW(model.parameters(), lr=args.learning_rate)
     
     if os.path.exists(args.prob_output_folder) == False:
         os.makedirs(args.prob_output_folder)
 
+    train_iterator = iter(training_dataloader)
     for iteration in tqdm(range(args.num_iterations), desc="Training"):
                     
-        if (iteration + 1) % 10 == 0:
+        if (iteration + 1) % 10 == 0 or not is_required_training(args.method):
             val_acc_logger = avg_acc_logger()
             val_bpd_logger = avg_logger()
             
@@ -252,10 +253,18 @@ if __name__ == "__main__":
                         "training_iteration": iteration,
                         })
                     
+                    # Save the last validation accuracy to a file for hyperparameter tuning
+                    with open("last_run_accuracy.txt", "w") as f:
+                        f.write(str(val_acc_logger.compute_accuracy()))
+                    
         if not is_required_training(args.method):
             break
-                    
-        batch = next(iter(training_dataloader))
+        
+        try:
+            batch = next(train_iterator)
+        except StopIteration:
+            train_iterator = iter(training_dataloader)
+            batch = next(train_iterator)
         
         bpd, is_correct, _ = train_or_test(
             args = args, 
@@ -279,3 +288,9 @@ if __name__ == "__main__":
         )
     save_probs(args, model, tokenizer, train_n_val_dataloader, device=device, name = "train_n_val")
     save_probs(args, model, tokenizer, test_dataloader, device=device, name = "test")
+
+    if is_required_training(args.method):
+        save_path = os.path.join(os.getcwd(), "examples", "ckpts")
+        os.makedirs(save_path, exist_ok=True)
+        torch.save(model.state_dict(), os.path.join(save_path, "model.pt"))
+        print(f"Model saved to {save_path}")

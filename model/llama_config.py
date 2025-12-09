@@ -88,7 +88,7 @@ class LlamaConfig:
         rope_theta=10000.0,
         rope_scaling=None,
         attention_bias=False,
-        attention_dropout=0.0,
+        attention_dropout=0.1,
         mlp_bias=False,
         head_dim=None,
         _attn_implementation="eager",

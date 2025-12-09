@@ -59,7 +59,16 @@ if __name__ == "__main__":
 
     # Load model
     model = LlamaModel(config)
-    load_model_weights(model, checkpoint, cache_dir=model_cache_dir, device=device)
+    
+    ckpt_path = os.path.join(os.getcwd(), "examples", "ckpts", "model.pt")
+    if os.path.exists(ckpt_path):
+        print(f"Loading fine-tuned model from {ckpt_path}")
+        state_dict = torch.load(ckpt_path, map_location=device)
+        model.load_state_dict(state_dict)
+    else:
+        print("Loading base model weights")
+        load_model_weights(model, checkpoint, cache_dir=model_cache_dir, device=device)
+        
     model = model.to(device)
     
     test_dataset = CPEN455_2025_W1_Dataset(csv_path=args.test_dataset_path)
