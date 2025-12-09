@@ -20,6 +20,7 @@ from torch.utils.data import DataLoader
 
 from autograder.dataset import CPEN455_2025_W1_Dataset
 from model import LlamaModel
+from model.lora import apply_lora_to_linear, load_lora_weights
 from utils.weight_utils import load_model_weights
 from model.config import Config
 from model.tokenizer import Tokenizer
@@ -41,6 +42,11 @@ if __name__ == "__main__":
     # Training hyperparameters
     parser.add_argument("--num_iterations", type=int, default=100)
     parser.add_argument("--learning_rate", type=float, default=1e-5)
+    
+    # LoRA checkpoint loading
+    parser.add_argument("--lora_checkpoint", type=str, default="examples/ckpts/lora_adapter.ckpt",
+                       help="Path to LoRA checkpoint file (leave as is if not using LoRA)")
+    
     args = parser.parse_args()
 
     load_dotenv()
@@ -60,7 +66,47 @@ if __name__ == "__main__":
     # Load model
     model = LlamaModel(config)
     load_model_weights(model, checkpoint, cache_dir=model_cache_dir, device=device)
+    
+    # Load LoRA checkpoint if it exists
+    if os.path.exists(args.lora_checkpoint):
+        print(f"\nLoading LoRA checkpoint from {args.lora_checkpoint}")
+        checkpoint_data = torch.load(args.lora_checkpoint, map_location='cpu')
+        
+        # Extract LoRA config
+        lora_config = checkpoint_data.get('config', {})
+        rank = lora_config.get('rank', 8)
+        alpha = lora_config.get('alpha', 16.0)
+        lora_dropout = lora_config.get('lora_dropout', 0.0)
+        lora_targets = lora_config.get('lora_targets', 'q_proj,v_proj')
+        
+        print(f"LoRA config: rank={rank}, alpha={alpha}, targets={lora_targets}")
+        
+        # Apply LoRA to model
+        lora_targets_tuple = tuple(lora_targets.split(','))
+        model = apply_lora_to_linear(
+            model,
+            target_names=lora_targets_tuple,
+            rank=rank,
+            alpha=alpha,
+            dropout=lora_dropout
+        )
+        
+        # Load LoRA weights
+        lora_state = checkpoint_data['lora_state_dict']
+        load_lora_weights(model, lora_state)
+        
+        # Freeze all non-LoRA parameters
+        for name, param in model.named_parameters():
+            if 'lora_' not in name:
+                param.requires_grad = False
+        
+        print(f"Loaded LoRA checkpoint (val_accuracy: {checkpoint_data.get('val_accuracy', 'N/A')})")
+    else:
+        print(f"\nNo LoRA checkpoint found at {args.lora_checkpoint}")
+        print("Using base model without LoRA")
+    
     model = model.to(device)
+    model.eval()
     
     test_dataset = CPEN455_2025_W1_Dataset(csv_path=args.test_dataset_path)
     

@@ -40,3 +40,12 @@ from .layers import LlamaDecoderLayer
 
 # Main models
 from .llama import LlamaModel
+
+# LoRA
+from .lora import (
+    LoRALinear,
+    apply_lora_to_linear,
+    count_parameters,
+    get_lora_state_dict,
+    load_lora_weights,
+)

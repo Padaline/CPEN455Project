@@ -96,7 +96,7 @@ def bayes_inverse_llm_classifier(args, model, batch, tokenizer, device):
 
         return is_correct, (probs.detach().cpu(), labels_pred.detach().cpu())
 
-def train_or_test(args, model, tokenizer, batch, optimizer=None, is_training=True):
+def train_or_test(args, model, tokenizer, batch, optimizer=None, is_training=True, device='cpu'):
     if is_training:
         model.train()
     else:
@@ -241,7 +241,8 @@ if __name__ == "__main__":
                         model = model, 
                         tokenizer = tokenizer, 
                         batch = batch, 
-                        is_training=False)
+                        is_training=False,
+                        device=device)
                     
                     val_acc_logger.update(is_correct)
                     val_bpd_logger.update(bpd.item())
@@ -263,7 +264,8 @@ if __name__ == "__main__":
             tokenizer = tokenizer, 
             batch = batch, 
             optimizer = optimizer,
-            is_training = True)
+            is_training = True,
+            device=device)
         
         wandb.log({
             "training_batch_bpd": bpd.item(),
