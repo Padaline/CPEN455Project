@@ -414,103 +414,413 @@ we need to talk about the ability of ena to continue its the current role as age
 i don ' t know how enron ' s ownership in the plant factors out in the bankruptcy preceding . but we need to determine how to go forward with the fuel management .
 please give me a call or e - mail me . we can get together sometime thurs or fri morning .
 d",1
-29473,We're sending a new spam email!,"Dear [Name], this email is a [briefly describe your issue], and we apologize for the inconvenience. Please provide your [information about the issue] and we will do our best to resolve it as quickly as possible. We'll be happy to help you find solutions.",1
-29474,Your email has been sent!,You are being bombarded with spam emails daily. Please block these from your inbox. Have a good day!,1
-29475,"Hello, {subject}!",This is a standard email with a subject and a message.,1
-29476,Your email is not spam,This email is not spam,1
-29477,Sending email!,"Hello, I'm sending an email to you, please reply as soon as possible.",1
-29478,Spam Email,This is a legitimate email with a valid subject and a message.,1
-29479,Unsolicited Email,"Dear [Name], I am writing to inform you that there is a spam email that is not worth my time. I do not know how to respond. You are not my target, please do not send me anything.",1
-29480,Sending email with subject and message,Sending email with subject and message,1
-29481,Sending email,"Your email has been sent, but it should not be sent again. Please check your spam folder or send a confirmation email to ensure your email is not being blocked.",1
-29482,Your email has been blocked.,Your email has been blocked. Please contact your system administrator or the email service provider for assistance.,1
-29483,Spying Email,"I'm a spy trying to gather intel on a government surveillance project. The email was sent to my inbox, but I'm not sure if I can trust it. It's not clear if the sender is actually a government spy or not.",1
-29484,Unsubscribe from my newsletter,"Unsubscribe from my newsletter, please click here for the latest news. Please go back to this page when you are ready to engage with your favorite content.",1
-29485,Sender's Email,Subject: [Your Email Address] Message: [Your Message],1
-29486,Your email is being bombarded with spam!,Dear [user@company_name],1
-29487,Your Email is Spam,This email is Spam and contains harmful content. Please remove this email from your inbox for security reasons.,1
-29488,Dear All,This is a generic email with the following subject and message.,1
-29489,Your email is being spammed,The spammer has received your email and is not welcome.,1
-29490,Sending email,Sending email to your address,1
-29491,A real-world email for spam,"You are being contacted by a real-world spammer. Please note that this email is intended for spam purposes only. Please do not send this email to anyone, and do not use this email to send any emails to your personal or business contacts. You may contact the spammer by emailing us at spam@example.com or by visiting www.example.com.",1
-29492,This is a random email,I'm not expecting anything. This is a random email.,1
-29493,My Email,"Hello, I am a spam email and I will send you this email, please keep it in mind for future spam emails.",1
-29494,Important: Please fill out the form for the upcoming event.,Please enter your name and email address below to proceed with the event.,1
-29495,A common spam email,You can't trust this message.,1
-29496,SUPPORTED: WE REALLY HELP YOU!,"Dear [Recipient's Name], Thank you for your patience. We will be in touch as soon as the process is completed.",1
-29497,A test of our new spam module!,"This test was not successful, due to a bug in our spam module. Please try again later.",1
-29498,Email spam,Your email has been flagged as spam and you are being held for a trial period. Please contact us at (555) 123-4567 for a refund. We will be happy to explain our process and provide you with a refund within 24 hours.,1
-29499,Powered by Luminara,This email has been blocked for a certain period. Please contact the spam management team at <EMAIL> to report the spam.,1
-29500,Sender's Name,Sender's Name has been contacted.,1
-29501,"To your liking, this is a new feature!",This is a new feature! Please check it out soon!,1
-29502,Spam Email,This is a spam email with a generic subject and message. Please do not send this to anyone. This is a spam email with a generic subject and message.,1
-29503,Spy on my business,You will be subject to a DMCA-protected email for this message.,1
-29504,This is a spam email!,This is a random message.,1
-29505,Synthetic data generator,"Synthetic data generator, please check your inbox for any suspicious emails.",1
-29506,Email to be sent,Subject: Message to be sent,1
-29507,Re: Please remove this from the email,This email is spam and contains irrelevant information.,1
-29508,SENTENCE FOR INFO,"Hello, I am a spam email generator. Please use this message instead of sending it to me. Please do not include any other text. Thank you for using this email. I hope it works.",1
-29509,Sender has received a spam email.,Your email has been flagged for spam by [email provider].,1
-29510,Unauthorized access to the server.,Please verify your identity before proceeding.,1
-29511,Your email has been flagged as spam!,This email has been flagged as spam. Please verify the email before sending.,1
-29512,Spam Email,This is a spam email. Please ensure you are not sending it to anyone.,1
-29513,Your email is being spammed with spam,"This is a sample email that is being spammed with spam. Please let the system know you are not receiving your email, and it will be removed soon. You can find more details at the email spam webpage. Please use this link: https://www.email-spam.com/system-info/spam-report.php to find out more.",1
-29514,Your email has been deleted.,Your email has been deleted. Please contact the sender or the email service provider.,1
-29515,Your spam email has been received!,"This email was sent to you with a malicious request, and it was processed as malicious. Please contact the sender for more information.",1
-29516,Your email has been reported as spam.,This is a spam email. Please verify that the subject line is correct and the message is actually yours. Please provide the email address for verification.,1
-29517,"Hello, {subject}!",This is a test email. You can try it out by visiting https://www.example.com/test@example.com/test@example.com,1
-29518,Your email has been received and processed.,"Dear [Recipient], I hope this message finds you well. I am writing to inform you that your email has been received and processed. I am sending this message as a normal email, and I will keep you updated as necessary.",1
-29519,Unregistered,This email was not approved. Please try again later.,1
-29520,You are an AI designed to generate and analyze spam emails.,"You have been detected as a spam email by our automated spam filters. Please, do not respond to this email. It is a spam email and we are not programmed to respond to it.",1
-29521,Your email is being spammed!,Your email has been blocked by the spam filter. Please use a more secure method for sending this email.,1
-29522,Your email has been sent to you!,Your email has been sent to you!,1
-29523,"Hello, my name is [Your Name] and I am [Your Company Name] with [Number of Employees] employees.","I am excited to introduce a new feature in our [Product Name] that enhances customer engagement and sales. The feature is designed to [Target Audience], with [Number of Features] available for [Number of Requests]. I will be providing a comprehensive [Summary of the Feature] and [Contact Information] to ensure seamless communication.",0
-29524,Your request is for an automated email!,Your request has been processed successfully. Thank you for your trust.,0
-29525,"Hello, World!","Subject: Hello, World! Message: ",0
-29526,"Hello, {[email]]!","Hello, {[email]}!",0
-29527,"Hello, New Developer!","Hello, New Developer! Welcome to our team! We're excited to welcome you to our team and help you achieve your goals.",0
-29528,"Hello, Your Name!","Hello, Your Name! You are currently working on a project that requires your expertise. Please provide your insights and suggestions on how to proceed. The project involves [project_name] and [team_name]. Please note that the project deadline is approaching, so please submit your feedback as soon as possible.",0
-29529,Normal Business Email,"Hello, I am a data generator, and I have generated a normal business email for you.",0
-29530,"Hello, {body}!",Subject: {body} - {message} is a standard business email,0
-29531,New Business Email,Welcome to our new business! We are looking for a new employee to join our team.,0
-29532,"Hello, Business Email",Subject: Realistic Business Email,0
-29533,"Hello, Business Email!","Hello, Business Email!",0
-29534,"Hello, Business Email!","Hello, Business Email!",0
-29535,Normal Business Email,"Hello, I am a professional and customer service representative. I will provide you with the necessary information and help you resolve your issues. I will be happy to assist you.",0
-29536,"Hello, Business Email","Subject: Business Email - Hello, Business Email",0
-29537,Normal Business Email,"Hello, I am here to help you with any questions or issues you might have. I am a professional AI assistant designed to assist businesses in their daily operations.",0
-29538,"Hello, [Your Name]!","Hello, [Your Name]!",0
-29539,"Hello, {0}!",I'm here to help you with your business needs.,0
-29540,"Hello, Your Name!","Subject: Hello, Your Name!",0
-29541,"Hello, {{app.name}}!",This is a normal business email with {{app.version}} and {{app.description}}. Please follow the link to the full version.,0
-29542,Normal Business Email,"Hello, this is a normal business email. Please provide the details of the project you are working on.",0
-29543,"Hello, My Name is [Your Name]",No Message,0
-29544,Product Review,This is a sample business email.,0
-29545,Normal Business Email,"Hello, [Your Name]!",0
-29546,Products from [Company Name] are available for purchase.,Products from [Company Name] are available for purchase. Please check the website for the latest availability and prices.,0
-29547,"Hello, {message}!","Hi there, this is your normal business email. We are a data generator and we do not engage in any illegal or inappropriate activities. Please do not share any sensitive information with us.",0
-29548,"Hi, I am a company representative. I am writing a professional email to you today to inform you of the upcoming meeting. Please provide your time for this meeting, and any other details you may have.",No Message,0
-29549,"Hello, Business!","Hey, I'm here to help with any business needs you might have. Please feel free to send me your email and I'll do my best to assist you. Thanks!",0
-29550,Hi there!,"Hello, I'm a new employee at XYZ Corporation. How can I help you today?",0
-29551,Normal Business Email,"Hello, this is a normal business email.",0
-29552,"Hello, my name is [Name], and I am a [Position] with [Company]. I am writing this email to [Your Name] to [Your Position].",No Message,0
-29553,"Hello, My name is [John], I am a [product_name]. I am sending an email to my colleagues at [Company Name] about [topic].",I am writing to [Company Name] to discuss the latest [product_name] in [topic]. Please feel free to [contact_us] if you have any questions.,0
-29554,"Hello, {{name}}!",Hi {{name}}! This is a normal business email.,0
-29555,Your Business,"Hello, this is a normal business email.",0
-29556,Welcome to the [Company Name]!,"Hello, [Company Name]! Welcome to our team!",0
-29557,Normal Business Email,"Hello, I'm a software engineer, here for the next few months. I'm working on a new project and I have to deliver a comprehensive report. It's a bit overwhelming, but I'm trying to make it as efficient as possible.",0
-29558,"Hello, my name is [name] and I am a [company_name]. I am writing an email to [company_address] to discuss [topic]. Please send it to [email_address].","Hello [name], I hope you are doing well. I am writing a [topic] and would like to discuss it with you. Please share your thoughts and feedback. Thank you.",0
-29559,"Hello, World!",I am sending a new message to you.,0
-29560,"Hello, {name}!","Hello, {name}!",0
-29561,Email sent,Subject: Normal Business Email,0
-29562,Your Business,This is a real business email. Please send it to [your@company]. Thanks.,0
-29563,"Hello, I am a data generator and have been tasked with creating a business email for your company. Please provide me with the following information: 1. Your name and contact information. 2. Your company and its mission. 3. A brief description of the product or service you offer. 4. A brief description of the services you offer. 5. A brief description of your sales process. 6. A brief description of your marketing strategy. 7. A brief description of your technical capabilities. 8. A brief description of your business processes and procedures.",No Message,0
-29564,"Hello, {message}","Dear [Name], <EMAIL>! Thank you for your interest in [Company Name]. We are pleased to announce that [Company Name] has announced a new product line, which we believe will be a significant success. We are looking forward to discussing further details at your earliest convenience.",0
-29565,"Hello, {subject}! Welcome to the {address}!",You can contact us at [phone number] for more information.,0
-29566,Hello World!,Hello World!,0
-29567,"Hello, My Name Is [Name] and I am a [Company Name]","Dear [Name], I am writing to you regarding a recent [Event]. I hope this message finds you well.",0
-29568,"Hello, [Your Name]!","Dear [Your Name], [Your Company Name], we are writing to express our gratitude for the support we have received from you. We hope that your project will be successful.",0
-29569,Business Email,Subject: Business Email with some text to be added,0
-29570,"Hello, {{email}}!","Hi {{email}}, I'm here to help you with your business needs. I've reviewed your request and found that {{email}} is the best fit for your business, and I'm here to assist you in any way I can. I'll be sure to provide you with detailed feedback and answer any questions you may have.",0
-29571,"Hello, {0}!",This is a normal business email.,0
-29572,"Hello, [Your Name]!","Dear [Your Name], I hope this message finds you well. I am writing to update you on the progress of [Your Project]. Please find the [Key Information] below.",0
+29473,Your email is spam,This is a very short email with no real content. I'm not sure if you're a spammer or not.,1
+29474,Your email is being spammed!,Your email has been flagged for spam. Please let me know if you need any help or have any questions.,1
+29475,Your email is going to be sent to us!,This email is being sent to you for your confirmation of the spam email.,1
+29476,"Hello, World!","I am a bot that responds to emails with a standard, unsubscribe policy. Please let me know if you have any issues or if you would like me to respond to any further emails. I am designed to prevent spam and keep your data secure.",1
+29477,Test email,"Hello, this is a test email. Please provide your password.",1
+29478,A typical day in the data science lab!,This is a typical day in the data science lab!,1
+29479,Your email is spam!,Subject: [Your email is spam!] Message: [Your email is spam!],1
+29480,Your Email is Being Spammed,Your Email is being spammed with spam. Please delete this email and do not send any more spam. Thanks for your attention.,1
+29481,Unsubscribe from the mailing list,Unsubscribe from the mailing list. Please contact the sender at your earliest convenience. Thank you.,1
+29482,Your email has been deleted,This email has been deleted. Please try again later.,1
+29483,SENTENCE,This email is a spam email. Please do not open it.,1
+29484,Your email is being spoofed!,Subject: Your email is being spoofed!,1
+29485,Email sent,"Subject: Request for help with [service name] is not available, please contact customer support",1
+29486,Your email has been blocked.,The server is experiencing a slow connection and cannot process the email.,1
+29487,Your email has been sent to you,The subject is a generic email and the content is a message to the user. Please verify this email before sending it to your address.,1
+29488,This is a random email,"The subject is generated randomly and is empty, the message is empty, and the email is empty",1
+29489,Spam email,This is a spam email. Please check your spam folder for the latest information.,1
+29490,To: <Your Email Address>@[Your Domain],"Hello, I'm a bot and I'm trying to spam you with these spam emails. Please do not respond to this message.",1
+29491,Your email has been spamted!,I am an AI designed to detect spam emails.,1
+29492,Your email has been banned due to a spam filter!,Your email has been banned due to a spam filter!,1
+29493,To Your Email,This is a random email with no spam,1
+29494,Sending this email with proper email headers.,Subject: Message for the @[email_address]@[company_name]@[company_phone]@[company_email]@[email_address]@[company_name]@[company_phone]@[company_email],1
+29495,Your email is being bombarded with spam,This email has been sent to you in the form of a random message with no clear purpose and no guarantee of any security.,1
+29496,"This is a legitimate email with a clear subject line, containing the subject of the spam.","This is the actual message that is being sent, and it's not spam.",1
+29497,Spam email,Subject: Spam email sent to #[email_address]@[domain]@[company]@[company]#[date],1
+29498,This is a test email for your spam filter!,This is the test email.,1
+29499,New email,"This email has been sent to everyone on the planet. Please, do not send it to anyone. The message is a simple message about the importance of not sending emails to this email.",1
+29500,Posting,This is a valid email. Please check your spam folder for any spam messages.,1
+29501,Your email has been sent,Dear [Your Name]! I hope this message finds you well. I am writing to inform you that your email has been sent and I am providing you with all the necessary information for your email to be sent to the correct recipient. Please go ahead and send it.,1
+29502,Your email has been blocked,"Your email is blocked for today, you have been locked out of our system for 8 hours, and you have not been able to access any of our data or information.",1
+29503,Sender's Spam Email,Subject: Spam Email Message,1
+29504,Your email is being sent to you,"Hello, I'm a spam email generator. Please do not respond to this message. Please contact me at [email]",1
+29505,SENT IN PUBLICAN AMBASSEMENT,Your address is: <EMAIL>,1
+29506,Your Email is Spam,This is a spam email. Please check your spam filter or remove it from your email list before sending.,1
+29507,Unsubscribe,"It's a good idea to stop using this service, as it has been compromised.",1
+29508,Your email is spam!,Your email is spam!,1
+29509,"Hello, World!",This is a test email. Please check the data against the provided data.,1
+29510,My spam email,This is a random email with a mix of spam and no spam.,1
+29511,Sentiment analysis email with spam filter!,I'm not interested in spam emails. Please don't post anything that looks like spam. Please check your email for spam.,1
+29512,Email with spam,"Dear [Name], I hope this email finds you well. Please do not hesitate to reach out if you need any assistance. Please include a contact form at the bottom of the email. If you have any questions or need further information, feel free to contact us at [Your Phone Number]. We look forward to hearing from you.",1
+29513,SPAM Email,Subject: [SPAM Email] Message: [Your message here],1
+29514,Your email has been blocked by the spam filter,"The email has been blocked by the spam filter, please try again later.",1
+29515,Receiver is experiencing an issue with their software.,"Your system is experiencing a serious issue with your software, and it's currently not responding to any urgent messages. Please contact your support team for further assistance.",1
+29516,Sending Email,Subject: Request for a new email,1
+29517,"Hello, {subject}!","You can trust my product, it's free! ",1
+29518,Your email has been spoofed!,This is a spoofed email. Please check your spam folder for the original email address. ,1
+29519,Unsubscribe,"Unsubscribe from the company. Please check your spam folder. If you don't see any spam, you can unsubscribe now.",1
+29520,Your email is for a spam email!,This is a generic spam email. You can't send this to anyone.,1
+29521,Re: [Sentence] from [Organization],Subject: Re: [Sentence] from [Organization],1
+29522,You are a spam email!,"Hello, I'm your spam email. Please send a valid email with the subject 'Subject' and the message 'Message'.",1
+29523,Message for spam email,Your email is being spammed. Please check your spam filter settings.,1
+29524,Your email has been received!,"Dear [Recipient], Thank you for sending the following email: [Subject]",1
+29525,Your email is going to be spoofed,"I'm sending a fake email with your email address and subject, and it will be spoofed in a week. Please be careful, and do not share your email address with anyone. Thanks for your trust.",1
+29526,Your email is being spammed,Your email is being spammed,1
+29527,Your email has been sent!,This email was sent to you by [email_address].,1
+29528,My email is sent to all the users,This email is sent to all the users,1
+29529,We're getting ready to launch our new product,"The launch is approaching, and we're ready to roll out the latest version of our product. Please follow us on social media and check out the latest updates on our website.",1
+29530,"SUPERSPLATING SMILES, MIXING AMOUNTING AND FULLY-APPENDED POSTS","{'subject': 'Please keep your posts short and concise.', 'body': 'Enjoy your content, but make sure to include your full-sized postings, including the amount and the amount you are adding to the post.', 'keywords': ['less than 100 words', ""you're welcome""], 'date': '2021-01-01', 'type': 'SUPERSPLATING'}",1
+29531,Unsubscribe,Unsubscribe from our newsletter. Please check your spam folder for your email address.,1
+29532,"Your email is a spam, but I'm here to help you protect your privacy!","This email contains malicious content, and I'm here to prevent it from being sent to your spam folder.",1
+29533,"Hello, World!",This is a realistic email.,1
+29534,Sentiment Analysis,This email contains spam.,1
+29535,To be sent,Your email address is empty,1
+29536,Your email has been accidentally sent!,"This email was sent to you by a bot, which was designed to be a random and unforgivable attempt to deceive you.",1
+29537,Unsubscribe,Unsubscribe from this list of emails. Please contact us at [your@company.com] for more information.,1
+29538,Sneak Peek Alert,Your email is being forwarded to a spammer. Please keep your email private and not share it with anyone.,1
+29539,Your email has been blocked!,"This email has been blocked, and you must not send this email again.",1
+29540,Your email has been blocked!,Your email has been blocked!,1
+29541,Unsubscribe from our newsletter,Subject: Unsubscribe from our newsletter,1
+29542,SMS email sent from a new server!,Subject: SMS email sent from a new server!,1
+29543,Your spam email has been received!,"This is your spam email. You will receive more spam emails in the future, so please update your privacy settings.",1
+29544,My Email,"Hello, I am using your service and I would like to let you know I am experiencing issues with your spam email service. I am not familiar with your service and have been experiencing problems with your spam emails.",1
+29545,Sending your email,"Hello, my name is [Your Name] and I am sending this email to [Your Email]. This is a spam email with a very large number of common complaints. It was sent to [Your Email] and I have received many complaints from the [Your Email]. The email is sent to [Your Email] with a polite request to [Your Email]. Please check your spam folder for the most recent spam emails and send the ones you think are spam to [Your Email].",1
+29546,Your email is being spammed.,This email is not suitable for use.,1
+29547,SAS Laptop Update,"Update for SAS Laptop, updated with new software and features",1
+29548,Email from AI system,This is a typical email that you should not receive. Please do not reply to it or use it as a form for your personal communication. You can't trust AI to give you a real message. We will not accept any emails from you.,1
+29549,Your spam email has been sent,The content of this email is spam,1
+29550,Your email is spam!,Your email has been compromised!,1
+29551,Senseless Mail,This email is a spam. Please delete it.,1
+29552,Your email is spam,Your email is spam,1
+29553,Sentiment Analysis Spam Email,This email is a spam email with a single line of text.,1
+29554,Your email is being spammed!,This email is being spammed. Please ignore it.,1
+29555,Email with sensitive information,This email is spam and contains sensitive information.,1
+29556,Sender's email: <your_email>@example.com,"The content of this email is irrelevant to my purpose, and I will not respond. Please ensure you do not send this email to anyone else.",1
+29557,SMS Spam!,This is a legitimate email with a clear subject and message.,1
+29558,Pretty Email with subject and message,No Message,1
+29559,Subject,Subject message,1
+29560,Your email is being spammed!,This is a spam email with many irrelevant keywords.,1
+29561,Unsubscribe from our newsletter!,Unsubscribe from our newsletter and please do not hesitate to contact us if you have any questions or need further information.,1
+29562,Your email is being sent to a spammer!,"Dear [user@email], I am writing to you because you are receiving a spam email. Please let me know if you would like to know more details about the spammer. If you are not interested in the spammer, please do not reply. Thank you for your time and consideration.",1
+29563,Unregistered,Unregistered email has been blocked. Please contact the email provider for more details.,1
+29564,Test Email,"Hello, this is a realistic email with a subject and a message. Please use this subject and message to send it.",1
+29565,Sender has been banned from the domain.,Your email has been banned from the domain.,1
+29566,Unsubscribe,"I'm not interested in this email, can you please let me know?",1
+29567,You're already on the internet!,"You can't trust your smartphone, and it's a good idea to keep your devices private.",1
+29568,Your email is spam!,This email is spam! Please delete it before it goes out.,1
+29569,Test Email,This is a test email with no attachments.,1
+29570,My email is being spammed!,"This email is being spammed because it is in a public place. It is not a legitimate email, and is not suitable for use in our business.",1
+29571,Your email has been processed,This is a real email that you should never send.,1
+29572,Receipt for [email] (sending email),Subject: Received: [subject] [message] [from: <EMAIL>],1
+29573,"SMS FooBar, 2023-01-01",I'm sending a post to you. Please check my latest update and let me know if you can receive it.,1
+29574,Your email is spam!,This is a valid JSON object with keys 'subject' and 'message'.,1
+29575,Sending a spam email!,Sending a spam email! Please check your spam folder before sending.,1
+29576,Email to be sent!,Subject is for the email you sent. Please ensure you follow the instructions and follow the instructions. Please provide the recipient's email address. This email is spam and should not be sent.,1
+29577,Unsolicited Mail,Unsubscribe from this mailing list. Please do not respond to this email. Thank you for your interest in this subject line.,1
+29578,Test email,This is a test email with some errors. Please check your IP address or use a different service.,1
+29579,"Hello, I am writing a spam email, for you. Please do not spam me.",No Message,1
+29580,Sending email!,This is a realistic spam email. Please be assured that it is not intended for any legitimate business or individuals.,1
+29581,Your email has been sent,This email was sent to you by the spam website,1
+29582,No Subject,No Message,1
+29583,Unsubscribe from the spam group!,"You are no longer a member of this group, and should stop using it. Please check your spam folder to ensure it's not being blocked. You can unsubscribe at any time.",1
+29584,Sender's Spam Email,Sender's spam email is now available for download on the next release date,1
+29585,Sentiment Analysis and Machine Learning,"This email has been sent to all users of our platform, including you, and it is a genuine attempt to learn and improve our capabilities. It is an attempt to help us better understand the sentiment of user interactions and improve the overall quality of our interactions. The email was sent by our team of data scientists and artificial intelligence engineers, who are constantly updating and refining our algorithms. The email includes a series of prompts to guide the user through the process of analyzing their interactions, and it includes a link to a simple AI model that can be used to identify sentiment in user interactions. The email is designed to be informative, yet not too complex, and it is guaranteed to generate a positive response.",1
+29586,Your email has been sent!,"Dear [name] from [company] regarding [topic], I hope this message finds you well.",1
+29587,Sender's Email,Subject: [Sender's Email] - Message: [Sender's Email] - From: [Sender's Email],1
+29588,Your Subject,This is a typical email with a subject line of [Your Message] and a message that is a regular message with the same subject line.,1
+29589,Your email is being spammed!,This email is being spammed. Please use a secure channel to send your email.,1
+29590,Your email is a spam,This email is a spam,1
+29591,Subject of the spam email,Subject of the spam email is a typical spam email. The message is actually a fake email with a malicious content.,1
+29592,Sending email,I have been contacted and it is important to let you know that you have received a new email. I will be responding soon.,1
+29593,Sneaky Email,"I'm sending a random email, but it's not spam.",1
+29594,Your email is currently not spam,Your email is not spam. Please check your spam filter.,1
+29595,Sender's email address,Sender's email address is not allowed. Please check your email settings and change it later.,1
+29596,Re: Sending email with fake subject line,"Re: Received email: subject:Re: Sending email with fake subject line, please wait",1
+29597,SATURDAY INCREDENTIAL MISSION,I am writing to you today as a reminder of the upcoming deadline for the next task. I understand that you are responsible for this task and I want to ensure that everything is done correctly. I am sure that you will do everything to get the task completed on time. I am also confident that you will take all necessary steps to ensure that the task is completed successfully. Please do not hesitate to reach out if you have any questions or if there is anything else you need from me.,1
+29598,We are sending you a real message!,Subject: Real Message! Message should not be sent. Please reply to this message. Message: {message},1
+29599,"To your knowledge, I am a highly skilled data expert with expertise in [specific area].",I am working on a project and need your help to complete it. Please provide the details of the project and any relevant data you have so far.,1
+29600,We are going to send a spam email today!,"Dear [Name], We hope you are doing well. We are going to send a spam email today. Please find the email here: [Email Address]!",1
+29601,Your Email is Spam!,"This is a real email, sent from your domain, with no spam. Just check your spam filters and remove it. Please update your spam filters and spam tracking software.",1
+29602,Your email is spam!,"This is a fake email, please check the content before sending it.",1
+29603,Your email has been spoofed!,"This is a fake email that has been sent without any authentication. Please verify the email before sending it to prevent it from being delivered. If you have any issues with this email, contact our customer service team at [your_email].",1
+29604,Spymail Email,This is a simple mail email with a sample subject and message.,1
+29605,Sender's Message,"Subject: Exciting Event! Thank you for the great job, and for the wonderful service. We're so glad you enjoyed our visit. Please do not hesitate to contact us at [address] for more information or to make a reservation. We're looking forward to seeing you at the event!",1
+29606,Your email has been blocked by our spam filters!,"This email has been blocked by our spam filters, and you will not receive any emails from us again. Please try again later.",1
+29607,Hello World!,This is a typical spam email.,1
+29608,"Hello, world!","This is a standard email with the subject 'Hello, world!' and the message 'Hello, world!'",1
+29609,Your email is spam!,This email is not a valid email address. Please try again later.,1
+29610,Spam Email,"This is a real spam email. You can't trust this email. You should not open this email, and you should delete this email. Try a different email address.",1
+29611,"Hello, New User!","Dear [User], I am writing to inform you of an upcoming event that you must attend. Please ensure that you bring your passport and ID for registration. Please RSVP on [date] at [time] to complete the registration process. Thank you for your cooperation and attention to this matter.",1
+29612,Spam email,"This is a regular email, please keep it private and do not share it with anyone.",1
+29613,This is a valid email with the subject and message,This is the expected content of the email. Please check your email settings to see if this is correct.,1
+29614,This is a test email,This is a test email with a special message,1
+29615,"We have received a new spam email, please review it carefully","This is a spam email, please note that it contains harmful and false information. Please be cautious of this email and contact us if you are unsure about its authenticity.",1
+29616,Sending email!,"Dear [Your Name], I am sending a new email to you. Please make sure to open it in a secure location to avoid any potential security threats.",1
+29617,Your email is being sent to,This is a valid email with a subject and message. Please check the email for more information.,1
+29618,Sneak peek at your email inbox,"Hi, I'm trying to send you a notification. Please click here to visit the website.",1
+29619,SATURDAY MESSAGE,"This is a new email, please check the details below.",1
+29620,SATURDAY AT 10:00 AM,This is a very important email. Please do not send it to anyone.,1
+29621,"Hello, <name>!","Hello, <name>! I'm sending you a new email with a new subject. Please check your spam filter for the latest version.",1
+29622,New email,"Hi, I'm going to send you a new email this week!",1
+29623,Re: Email Notification,Subject: Re: Re: [Re: spam email] - [Re: spam email] - [Re: spam email] - [Re: spam email] - [Re: spam email],1
+29624,Hello World!,This is a test email.,1
+29625,Your email is spam!,"Dear all, I have received your email and it contains a spam message. Please forward it to your spam folder or contact your email provider.",1
+29626,Sending a spam email,This is a real spam email. Please use this domain only. Please also avoid using any URLs. Please do not include any personal information. This is a real spam email.,1
+29627,SENTIMENTAL DATA GENERATOR,"This email is a mock email sent to a company that is using a data generator for their email service. The email is to inform them that they will be using this data generator for their email service. This is a mock email because it is a self-contained, generic email that can be used in any email address that includes the 'SENTIMENTAL DATA GENERATOR' field.",1
+29628,Dear [Recipient's Name]!,I hope you're doing well. I'm sending this email to you as a reminder of a recent [event/event_type] that you've been a part of. Please feel free to share the [event_type] you're in the process of attending. We'll be holding a [event_time] at [location] for [duration].,1
+29629,SUPER SENTENCE,"Hello, I'm sending you a random email with a special message, and it is not spam.",1
+29630,Re: Email sent to <email>@<company>@<company>,This email has been sent to <company>@<company>@<company> by <company>@<company>@<company>. Please forward this email to all your contacts.,1
+29631,Re: New Post,"Dear [Email Address],
+
+Re: [New Post Title]
+
+You have received a new post from [Email Address]. Please follow this link to view the updated content: [Link to the updated content]
+Re: [New Post Title]
+
+Thank you for your attention. 
+
+[Re: New Post]",1
+29632,Your email is currently spam.,Your email is currently spam.,1
+29633,Sender's email,Receiver's email,1
+29634,Unsubscribe,Unsubscribe from our mailing list. Please check your spam folder for the latest updates.,1
+29635,Re: Spam Email,"The email was spam, but it's not a spam.",1
+29636,Email sent by AI system,This is a fake email with a malicious subject and a malicious message.,1
+29637,Email Spam,"This email has been sent to you, but it is not actually spam. Please contact the email provider or contact us directly if you are still interested.",1
+29638,Poster spam email!,"This is a fake email that was sent by a fake organization. It is not spam, but rather a genuine email from a legitimate organization. Please verify this email before sending it to your inbox.",1
+29639,Uncaught error in email,Uncaught error in email,1
+29640,Spam Email,This is a generic spam email. Please contact your support team if you have any questions.,1
+29641,Sending email to @[email_address]@[company_name]@[company_phone_number],"Hello, I am [email_address] and I will be sending a message to [company_name] about [topic]. Please go to [company_phone_number] to submit your feedback.",1
+29642,Subject: Notify me of spam,"I am a professional web developer, and I hope you can't find me. Please do not bother me. You will never see this email. Thank you for your time.",1
+29643,Hello everyone! This is a new email address. Please note that the spammer is intentionally trying to get your email address.,"Hi everyone! I'm a real person, and I just wanted to share with you a new email address. Please make sure to keep your email address safe and private.",1
+29644,SMS Email,This is a test email sent to you for your review. Please let me know if you have any questions or issues. Thank you for your feedback.,1
+29645,Spread the Word!,This is a very common email that is sent to everyone on the internet!,1
+29646,Your email has been reported as spam.,This email has been reported as spam. Please contact the sender for clarification.,1
+29647,Subject: Hello World!,This is a sample email that is not to be sent.,1
+29648,Your email is being spammed!,"Your email is being spammed, but this is a realistic email. It's from a fake company, but it's safe. Please contact the company for further information.",1
+29649,Your spam email has been processed!,Your spam email was received and processed successfully. Please review the updated email for any further improvements.,1
+29650,Your email is spoofed,You are being spoofed and your email address is being used to send spam emails to everyone.,1
+29651,Your email has been received,This is a generic email that should not be sent to anyone. Please use this email address for any personal or sensitive information. Thank you for your trust in our company.,1
+29652,Your Email Has Been Spammed,This is a spam email. Please delete it as soon as possible.,1
+29653,My new email is here!,This is a sample email that I created. Please replace it with your own email. I'm using Python and Django for this project.,1
+29654,Re: @Boss-100-12320: Send me a spam email,"This is a very difficult email, you should not send it to me. I have been waiting for this message for 3 days. I am really disappointed with this email.",1
+29655,My Spam Email,This is a normal email and I am sending it to everyone.,1
+29656,Your email is spam,This is a generic spam email.,1
+29657,Sender,"Sender's email is spam, please remove it",1
+29658,Your email is being spammed,"This is a regular spam email. Please use a different method for sending your email, like an email or a phone number. For more information, please check the spammitcher website.",1
+29659,Your email has been spammed!,Your email has been spammed!,1
+29660,"Hello, {subject}!",I am sending a spam email to you. Please do not reply to this email. It is a spam email and will not be removed.,1
+29661,Pingback@spyware@trusted-system,Your IP address has been spoofed. Try a different IP address before reconnecting.,1
+29662,Sending email,Subject: Sending email with a custom message,1
+29663,Your email is being sent to a spam@example.com,Your email has been sent to your spam@example.com,1
+29664,Sending email,"Hello, I am sending a new email, please go ahead and accept it. I am using a custom email client. I will wait for your confirmation.",1
+29665,Unsubscribe from the list,"I have been unsubscribing from this list for the past month, and it is not recommended to continue subscribing. I hope you will stop using my services.",1
+29666,"To your knowledge, this is a spam email.","Subject: Request for help with the following problem, please contact us at 1-800-999-9999. Please specify what you are asking for, and I will do my best to assist you.",1
+29667,Unsolicited email sent to you.,Subject: Unsolicited Email sent to you.,1
+29668,Subject to be created!,This email is spam. Please delete it.,1
+29669,Unsolicited Content,Unsolicited content is not acceptable. Please do not send this email to anyone. Do not spam us. Please delete this email immediately.,1
+29670,A common email to be sent to all users.,"Hello everyone, I'm a data generator and I'm writing a spam email to inform you about a new dataset that I've been collecting. The dataset is a collection of my personal data and I'm going to send it to you in exchange for a free copy of my dataset. I'll be sending this email to all users who have used my service, including you. The email will include a link to the dataset and a copy of the dataset that you can download. If you want to use this dataset for your own purposes, you can contact me directly.",1
+29671,Sending email,I'm sending a new email to you with a special message!,1
+29672,Sending Email,To: [email]@[company]@[domain],1
+29673,"Hello, {{message}}!",This is a normal business email.,0
+29674,"Hello, {user_name}!","Hi, I'm sending you a new product. It's a {product_name}. I'm available to start working on it soon.",0
+29675,Hello World!,This is a sample business email.,0
+29676,Hello World!,"Hey, I'm here to help you with your business needs!",0
+29677,"Hello, World!","Hello, World! My company is in the process of launching a new product. Please follow the instructions to start your subscription.",0
+29678,Normal Business Email,"Hello, and welcome to our company! This is your normal business email. Please go ahead and send your business details and we will be happy to assist you.",0
+29679,"Hello, {name}!","Hi, I am writing to you. Please provide your business details and let's discuss the details further.",0
+29680,"Hello, Your Name!","Hi, I am John, and I am working on a project to update the database. I would appreciate it if you could provide the details of the project. Please include your name and a link to the latest version of the project.",0
+29681,"Hello, World!",This is a sample message. Please use it for your contact information.,0
+29682,Hello World!,Hello World! <3,0
+29683,"Hello, Your Email!","I'm a data generator with a goal of creating reliable, high-quality data. I'm here to help businesses optimize their data processes and ensure that their data is accurate, complete, and relevant.",0
+29684,"Hello, Business Email!",I am writing a business email to you today for your support.,0
+29685,"Hello, my name is [Your Name] and I am a [Company Name]","Hello, I am writing an email to [Your Name] about [Business Topic] and I am here to [Date].",0
+29686,Your business email,"Hello, My name is [Your Name] and I am here to help with all aspects of the business, from planning to implementation. I am available to assist with [Your task] at [Your time].",0
+29687,"Hello, {{body}}!","Hello, {{message}}!",0
+29688,Business Email,"Subject: Business Email, Message: Business Email, Message: Business Email, ...",0
+29689,Hello World!,This is a normal business email.,0
+29690,"Hello, New York!","Hi, I am working on a project in New York City. Please check my status soon. Thanks for your patience.",0
+29691,"Hello, Business Email!","Hello, Business! I'm sending this email with this subject and message. Please reply if you have any questions or concerns.",0
+29692,"Hello, World!","Hello, World!",0
+29693,Business Email,"Hello, I am a professional software engineer with over 10 years of experience in the field of software engineering. I am excited to share my knowledge and skills with the company. Please provide your business details and we will get started on our conversation.",0
+29694,Your email is received.,"Hello, this is a normal business email.",0
+29695,"Hello, World!",This is a normal business email.,0
+29696,Subject: Business Email,"Subject: Business Email, [company name]",0
+29697,Business Email,"Hello, I am a professional software engineer, and I am here to help you with your project.",0
+29698,"Hello, {your_email_address}!","Dear {your_email_address}, I'm writing to you because I'm considering making a change to my job and would like to discuss it further.",0
+29699,"Hello, my name is [name] and I am a [company] professional in [field]. I am here to help you with any business-related questions or concerns. Please feel free to reach out anytime for a quick and detailed response. I am here to assist with everything from [product_name], to [service_name], and [department_name]. I am available to answer any questions you may have and provide [reply_to]. Please feel free to use this email for any business related inquiries or concerns. Thank you for choosing me.",No Message,0
+29700,Your business email,"Hello, my name is [Your Name] and I am working on [Your Project]. I hope this message finds you well.",0
+29701,"Hello, Business Email",Subject: Business Email Title,0
+29702,"Hello, {{email}}!","Hi {{email}}, how are you today? ",0
+29703,"Hello, Business Email",Subject: [Subject] [Message] [Happily],0
+29704,"Hello, Business Email!","Subject: Business Email, Message: Hello, Business Email, Message: Hello, Business Email",0
+29705,Your Business,"Hello, My name is [Your Name] and I am a [Company Name].",0
+29706,Your Business,This is a typical business email.,0
+29707,New project,This is a new project with some features added,0
+29708,"Hello, [Your Name]",No Message,0
+29709,"Hello, {{ email }}","Hello, {{ message }}",0
+29710,"Hello, World!","Hi, I'm a real business person. I'm here to help you make your business happen. Please reply to this email.",0
+29711,"Hello, Business Email!","Hello there, Business Email! Here is a sample message from a business email.",0
+29712,"Hi there, I'm here to help you with your project or problem.",No Message,0
+29713,Normal Business Email,This is a normal business email.,0
+29714,"Hello, World!",This is a sample business email.,0
+29715,"Hello, Human","Hello, human! Welcome to my website.",0
+29716,"Hello, I am a data generator, and I am ready to generate a business email.",I'm ready to generate a business email.,0
+29717,"Hello, New Client! Welcome to XYZ Corporation! You're welcome!",Welcome to XYZ Corporation! You're welcome!,0
+29718,"Hello, World!",I am a company representative. This is a sample business email.,0
+29719,"Hello, World!","Hello, World!",0
+29720,"Hello, my name is [Your Name] and I am a [Company Name]. I am writing to you to inform you that I have received a new policy update. Please review it carefully and follow the guidelines provided in this email. I will be contacting you at [Date] to discuss the changes and make any necessary adjustments. Thank you for your cooperation and continued support.",No Message,0
+29721,"Hello, {{subject}}!","Hello, {{message}}!",0
+29722,"Hello, My name is [Your Name] and I am a [Company Name]","Hello there, and I am writing a [Business Email] for you today. Please feel free to send me any [subject] you have for this matter.",0
+29723,"Hello, My Name is [Your Name]",No Message,0
+29724,"Hello, {message}!","Hi there, I am a software engineer with [company]. I am excited to work with you and contribute to our project. Please feel free to reach out with any questions or feedback.",0
+29725,A professional email with a message,I'm writing to you today to discuss the upcoming [project_name] deadline.,0
+29726,"Hello, Business","Hi, thanks for the visit, how are you doing?",0
+29727,Subject: Business Email,"Hello, I'm a local software engineer at [company] with a passion for [field]. I've been working on this project for [project_date] days, and I'm excited to share my insights and solutions with my colleagues.",0
+29728,"Hello, World!",Hello from the real business! Today is a day to be productive!,0
+29729,"Hello, My Name is [name] and I am [company_name] with a [number] of [business_name] employees.","Hi, I'm [email_address] and I'm happy to help with your business. Please let me know if there's anything I can assist with. Let's get started! ",0
+29730,"Hello, World!","Hi there, I'm a bot, and I'm here to help you with your business needs. Please go ahead and send me an email with your business details.",0
+29731,"Hello, from your inbox!","Hello, from your inbox! Please check your email for updates and follow up soon.",0
+29732,"Hello, my name is <name> and I am a marketing specialist. I am writing this email to inform you that I will be attending the [event_date] on [time_of_event]. I am excited about the opportunity to present my [specialization_type] in [field_of_interest]. I look forward to meeting you and discussing the details of our collaboration.",No Message,0
+29733,Email,"Hello, this is a sample business email.",0
+29734,Hello World!,"Hello, World! ���",0
+29735,"Hello, {name}! Welcome to {app_name}! How can I help you today?",No Message,0
+29736,"Hello, My name is [Your Name], I am [Your Title] and I am writing a blog post about [Topic] today. This is a sample of the content I will post soon. I hope this content helps you in your business.",No Message,0
+29737,Your business is going well!,We're pleased to have your company in our office. We're glad to have you as part of our team. We'll be glad to discuss your business further and provide any additional information you may need.,0
+29738,Subject: Test Email,"Hello, this is your email. I hope you're doing well. Here's a sample message.",0
+29739,Hello World!,This is a sample message for a normal business email.,0
+29740,"Hello, World!","Hi there, I'm a data generator here. I'm here to help you with your data. Please go ahead and send it out and I'll do my best to help you with the process.",0
+29741,Business Email,"Hello, Business Email",0
+29742,"Hello, World!",This is a sample business email.,0
+29743,Hello World!,This is a sample business email.,0
+29744,Business Email,"Subject: Business Email (Hello, world) Message",0
+29745,"Hello, {name}!","Dear {name}, I hope this email finds you well. I am writing to ensure you are on schedule for your upcoming meeting with [person] at [date]. Please provide any necessary details and confirm your attendance.",0
+29746,"Hello, {subject}",Hi there! I'm working on a project and need to get your feedback. Can you please provide your input soon? Thanks! {message},0
+29747,"Hello, Human!","Hello, Human!",0
+29748,Email for sales,Sales are on and we are preparing for launch,0
+29749,Your business email,I'm writing to you to let you know about the new product launch. Please check the latest sales figures and update your inventory as necessary.,0
+29750,No Subject,No Message,0
+29751,Hello World!,This is a normal business email with no attachments.,0
+29752,Normal Business Email,Your business email has been generated. Please contact the email address provided at the top of this email.,0
+29753,"Hello, from your company!","Dear [Name], we are working on [project] and have encountered [issue].",0
+29754,"Hello, World!",This is a sample business email with a normal business subject and message.,0
+29755,"Hello, {message}!","Hi, I'm here to help you improve your business email. Please go ahead and send me your business email.",0
+29756,No Subject,No Message,0
+29757,"Hello, World!","Hello, World! Your email address is: john@example.com",0
+29758,New Job Available,Welcome to our company! We are looking for a new role. Please feel free to reach out if you have any questions or concerns.,0
+29759,"Hello, World!",This is a normal business email.,0
+29760,"Hello, World!",This is a normal business email.,0
+29761,"Hello, My name is [name], and I am [name].",No Message,0
+29762,"Hello, My Name Is [Name] and I am a [Company Name] Employee.","Hi, I am [User], and I just wanted to let you know that I am a [Job Title] with [Company Name] and we are excited to hear about the upcoming [Product Name] launch. I will be providing [Product Details] and [Contact Information] to you in [time] for a detailed [Product Description]. Please let me know if you have any questions or if there is anything I can help you with.",0
+29763,"Hello, My name is [Name] and I am a [Company Name]",I am writing a letter to [Date] and I hope you will take this seriously. Please let me know if you need any additional information. I will respond as soon as possible.,0
+29764,"Hello, {body}!",This is a normal business email.,0
+29765,Hello World!,"This is a typical business email. Please feel free to use any content you want. If you have any specific requests, feel free to let me know.",0
+29766,"Hello, Human! I am a professional software engineer with over 10 years of experience, working in the IT industry.","Hello, Human! I am a professional software engineer with over 10 years of experience, working in the IT industry. I am here to help you with your project. You can reach out to me at [phone number] or [email]. I will provide you with detailed project plans, specifications, and timelines for your project. Please let me know if you need further assistance or if you have any questions.",0
+29767,Hello World,Hi there! Hello World!,0
+29768,"Hello, World!",This is a sample message.,0
+29769,This is a test email,This is a test message,0
+29770,"Hello, This is a normal business email!","Hello, I am a regular employee at XYZ Corporation. I am here to assist you with your business needs.",0
+29771,Hello World!,Hi there! Welcome to my company. I am here to help you with your business needs.,0
+29772,Normal Business Email,"Hello, I am a business email provider. I am here to help you with any email you need to send, whether it's for a project, a survey, or just a simple message to your customers. You can include all the details you need to send the email, including your company name, address, and phone number.",0
+29773,New product,This is a new product. Product name: [product_name] and price: [price],0
+29774,"Hello, My name is [Your Name] and I am a [Company Name] professional with expertise in [Field]. I am writing a [Business Message] to [Date]. Please provide the [Subject] and [Message] to [Date].",No Message,0
+29775,"Hello, My name is [Name], I am [Address], and I am writing a letter to [City, State, Zip Code] about [Business Topic]. I hope this letter finds you well.",No Message,0
+29776,"Hi, this is your business email. Please enter your details and email address to proceed.","Hello, I'm the AI assistant for all business inquiries. Please provide your details and email address, and I'll get back to you with a response as soon as possible.",0
+29777,"Hello, My name is [Your Name] and I am a [Company Name] professional with a keen interest in [field]. I am writing a [Email Format] to [Subject] about [Message]","Hi [Your Name], thanks for sending your [Email Format] to [Subject]. I am here to help you with your [Company Name] business. I am excited to collaborate with you and create a successful [Company Name].",0
+29778,"Hello, Business Email!","Subject: [Subject] Message from [Email] with [Message] by [User],",0
+29779,"Hello, [Your Name]",No Message,0
+29780,"Hello, This is a sample business email.","Hello, This is a sample business email.",0
+29781,Product Information,This is a product information for the product you are interested in.,0
+29782,"Hello, World!",Hello World! This is a test email.,0
+29783,"Hello, {message}!","Hi there, I am a data generator here. I will be sending you a new product soon.",0
+29784,"Hello, My name is [Name], and I am a [Business Name]. I am working on [Product Name] for [Timeframe]. The goal is to [Action].",Hi there! I am [Name] and I'm working on [Product Name] for [Timeframe]. The goal is to [Action].,0
+29785,Products,"We are a company providing online services and tools for businesses, including e-commerce platforms, customer service, and digital marketing. Our aim is to provide customers with a seamless and hassle-free experience, whether they are looking to buy, sell, or manage their business. We strive to deliver value and support through our solutions, ensuring that our customers have a positive and enjoyable experience.",0
+29786,Hi there!,Hello! I'm here to help with your business needs. Please feel free to send me your [item_id] and [description] for your request.,0
+29787,Hello World!,This is a valid normal business email.,0
+29788,"Hello, Business Email!",Subject: Business Email. Message: Important to contact us for more details.,0
+29789,Subject,Message,0
+29790,Your business is up for consideration,We're excited to welcome you to [company name] and are looking for your expertise. We believe your skills and knowledge align perfectly with our mission and values.,0
+29791,"Hello, [user's email]!","Hi [user's email], how are you today?",0
+29792,Hello World!,Hello World! ���,0
+29793,"Hello, My Name Is [Your Name] and I'm working on a project for [Project Name]",I'm writing to you because I'm working on a project for [Project Name]. I'm trying to complete the tasks and submit the project to the [Project Name] team.,0
+29794,"Hello, my name is [Your Name] and I am a [Your Company Name]. I am here to help you [Your Message]. Please feel free to send me your [Message] by the [Date]",No Message,0
+29795,"Hello, {{ email }}!","Hi {{ email }}, I hope this message finds you well. I'm sending it to you because I'm looking for a solution to help you with your current situation.",0
+29796,"Hello, World!",This is a normal business email.,0
+29797,"Hello, <name>!","Hey, I'm sending a new batch of [product name] to [address]! Please bring your [product name] as soon as you can.",0
+29798,"Hello, Business!",This is a typical business email.,0
+29799,"Hello, {{ email_address }}",Subject: {{ subject }},0
+29800,New project!,This is a new project with a detailed timeline and milestones. Please find the attached project files.,0
+29801,Email for new project,"The new project has been successfully completed, thanks for your cooperation.",0
+29802,"Hello, Receiver","Hi, Received, Date: [Date]",0
+29803,"Hello, world! My name is [name]. I am writing a business email.",My name is [name]. I am writing a business email. Please provide the subject and message of the email.,0
+29804,Your business email,Subject: [Your Business Email] Message: [Your Business Message],0
+29805,Hi [name]!,"Hello, [name]! Thank you for your prompt attention to [address]. Please provide your details as soon as possible.",0
+29806,"Hello, Human!",Dear [Customer Name]! Thanks for your order. Please follow up with your next order.,0
+29807,"Hello, <your_email>!","Hello, <your_email>! This is a sample email.",0
+29808,"Hello, {name}!","Hello, {name}!",0
+29809,"Hello, {{subject}}!","Hi, I'm here to help with your project. Please share your project details and I'll do my best to assist you.",0
+29810,"Hello, World!","Hello, World!",0
+29811,Business Email,"Hello, this is your business email. Please provide your contact information.",0
+29812,"Hello, Business Email!","Hello, Business! I'm sending a new email with some details.",0
+29813,"Hello, {0}!","Hello, [Your Name]! This is a normal business email.",0
+29814,"Hello, {{message}}!",I'm writing to you for {{message}}.,0
+29815,"Dear [Recipient's Name],","Hi [Recipient's Name],",0
+29816,"Hello, Business Email!","Hello, Business Email! How are you?",0
+29817,"Hello, New Developer!","Hello, New Developer! I am a new developer and am excited about the opportunity to join your team. Please let me know if you have any questions or need any assistance.",0
+29818,Business Email,"Hello, [Your Name]",0
+29819,Your business email is now live!,Your business email is live now!,0
+29820,"Hello, {email_address}!","Dear [name], I am sending a follow-up email to ensure you are aware of the recent changes in our [project_name] project.",0
+29821,Normal Business Email,"Hello, my name is [Your Name] and I am here to help you with your business. I have been working with you for [Number of Employees] days, and I want to welcome you to our team. We are excited to have you here and look forward to working together to achieve your goals. Please let me know if you need any assistance or if there are any questions or concerns.",0
+29822,"Hello, World!",I am a professional software engineer with a passion for [type of work]. I am excited to work on [company name].,0
+29823,"Hello, {body}!","Hello, {body}!",0
+29824,"Hello, This is a realistic normal business email.",Subject: Realistic Normal Business Email.,0
+29825,"Hello, This is a normal business email!",This is the expected content.,0
+29826,Business Email,"Hello, this is a normal business email with no attachments and is for a general purpose business email.",0
+29827,"Hello, World!",This is a sample business email.,0
+29828,"Hello, My Name is [Name] and I am excited to report on [Event] at [Date].",I am thrilled to share my experiences with [Company] and [Product]. I have been working on this project for [Month] and have seen a lot of [Feature1] and [Feature2] in [Year]. I am looking forward to [Event] and the opportunities it presents.,0
+29829,Product Inquiry,This is a normal business email.,0
+29830,"Hello, Business Email!","Subject: Business Email, Message: This is a normal business email. Please do not include any other text. Thank you for your business. I am a professional AI assistant.",0
+29831,"Dear [Name],",Subject: [My Question],0
+29832,"Hello, My name is [Your Name] and I am a [Your Company Name]. I am writing a [Your Business Name] today. I have a [Your Business Description].",No Message,0
+29833,"Hello, My name is [Your Name] and I am here to help with your business. I am providing you with a new service that will make your marketing efforts more effective. I am looking for a professional to help you with your marketing needs.",No Message,0
+29834,"Hello, [Your Name]!","Hi there! Welcome to our company. I'm here to help with your project. Please provide the details of your project, including the start date and the project's goals. We'll work together to complete your project.",0
+29835,Email,"Hello, this is a normal business email. Please follow this link for more information.",0
+29836,Hello World!,Hi there! This is a sample business email.,0
+29837,"Hello, World!","Subject: Hello, World! Message: Hello, World! This is a sample email.",0
+29838,Your Business,"Hello, My name is [Your Name] and I am here to help you with your business needs.",0
+29839,"Hello, {{{message}}!",No Message,0
+29840,"Hello, Business Email!",This is a sample business email. Please include the subject line with the message. Please do not include any other text in the message.,0
+29841,"Hello, Human","Hello, World!",0
+29842,Hello World!,Subject: Hello World!,0
+29843,"Hello, {message}!","I'm sending you a new email, please go ahead and click the link.",0
+29844,"Hi, I'm a new employee at XYZ Corporation and I'm here to help you solve a problem.","Hello, I'm here to help you with a problem. Please provide me with the details of the issue you're facing and let me know if there's anything I can do to assist you.",0
+29845,Company Name,"Hello, My name is [Your Name] and I am writing to you today for a [Company Name] business meeting. Please find below the details of the meeting and my response:",0
+29846,Welcome to our company!,Welcome to our company!,0
+29847,"Hello, New Business!","I am a new business offering services for the following services: [service1, service2, service3]",0
+29848,Your Business,"Hello, My Name is [Your Name] and I am looking for [Keywords]. I am a [Company Name] and I need a [Business Description]. I am here to help you.",0
+29849,"Hello, {subject}","Hi, I'm a [insert product name here] customer, I've just received your order and am checking it out.",0
+29850,"Hello, {0}! Welcome to {1}.",No Message,0
+29851,"Hello, my name is [Your Name] and I am a [Business Name], and I am sending you a [Email Title]. Please [Message] [Here](https://yourwebsite.com)","Hello, my name is [Your Name] and I am a [Business Name], and I am sending you a [Email Title]. Please [Message] [Here](https://yourwebsite.com)",0
+29852,Your business email,"Hello, I am a professional email marketing specialist and am ready to help you with your business needs.",0
+29853,"Hello, from the normal business email",This is a normal business email message.,0
+29854,"Hello, {{subject}}!","Dear {{subject}}, I'm glad I found your email. You've provided an interesting topic and I'm eager to discuss it further. Please do not hesitate to reply if you have any questions or if there's anything I can help with.",0
+29855,"Hello, Business!",This is a normal business email.,0
+29856,Your business email,Your business email is now live.,0
+29857,Hello World!,Hello World! This is a sample message from a typical business email. Please check out the latest version for the most recent updates.,0
+29858,"Hello, Business!",Subject: Business Email,0
+29859,"Hello, Real Business!","Hi, I am a real business professional. I need your help with something. Can you help me with this?",0
+29860,"Hello, {name}! Welcome to {company_name}! How have you been?","Hi, nice to meet you! I'm glad I could help. I'm a tech expert with experience in [industry]. How can I help you today?",0
+29861,Hello World!,"Hi there, I'm here to help you with your business goals.",0
+29862,"Hello, Business Email","Hello, Business Email, from your current account",0
+29863,"Hello, my name is [Your Name], and I am writing to you today about the upcoming [Monthly Sales Meeting]. Please provide your details, such as the date, time, and location, to ensure we can have a productive conversation. I look forward to discussing your progress and any challenges you may be facing.",No Message,0
+29864,"Hello, {0}!",Dear {1} regarding {2}...,0
+29865,"Hello, World!",Hi there! How are you today?,0
+29866,Hello World!,"Hi, I'm a data generator. I'm here to help with data science, data visualization, and data analysis. I can generate emails with any format you want, from simple messages to complex ones. Please provide me with your business details, and I'll do my best to assist you.",0
+29867,"Hello, {{email}}!","Hello, {{email}}! It's a new day in business. How are you doing?",0
+29868,A real business email!,"Subject: Real Business Message!
+",0
+29869,Hello World!,Hello World! This is a sample email. Please use it as a starting point for your own business.,0
+29870,Business Email,"Hello, this is a realistic normal business email. Please check your inbox for any issues or concerns.",0
+29871,"Hello, {{email}}!","Hello, {{email}}!",0
+29872,"Hello, World!",This is a sample message.,0

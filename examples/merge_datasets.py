@@ -3,7 +3,7 @@ import os
 
 def merge_datasets():
     original_path = 'autograder/cpen455_released_datasets/train_val_subset.csv'
-    synthetic_path = 'synthetic_dataset.csv'
+    synthetic_path = 'synthetic_dataset_large.csv'
     output_path = 'combined_dataset.csv'
 
     if not os.path.exists(original_path):
