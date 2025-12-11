@@ -1,0 +1,101 @@
+Index,Subject,Message,Spam/Ham
+0,We're sending a new spam email!,"Dear [Name], this email is a [briefly describe your issue], and we apologize for the inconvenience. Please provide your [information about the issue] and we will do our best to resolve it as quickly as possible. We'll be happy to help you find solutions.",1
+1,Your email has been sent!,You are being bombarded with spam emails daily. Please block these from your inbox. Have a good day!,1
+2,"Hello, {subject}!",This is a standard email with a subject and a message.,1
+3,Your email is not spam,This email is not spam,1
+4,Sending email!,"Hello, I'm sending an email to you, please reply as soon as possible.",1
+5,Spam Email,This is a legitimate email with a valid subject and a message.,1
+6,Unsolicited Email,"Dear [Name], I am writing to inform you that there is a spam email that is not worth my time. I do not know how to respond. You are not my target, please do not send me anything.",1
+7,Sending email with subject and message,Sending email with subject and message,1
+8,Sending email,"Your email has been sent, but it should not be sent again. Please check your spam folder or send a confirmation email to ensure your email is not being blocked.",1
+9,Your email has been blocked.,Your email has been blocked. Please contact your system administrator or the email service provider for assistance.,1
+10,Spying Email,"I'm a spy trying to gather intel on a government surveillance project. The email was sent to my inbox, but I'm not sure if I can trust it. It's not clear if the sender is actually a government spy or not.",1
+11,Unsubscribe from my newsletter,"Unsubscribe from my newsletter, please click here for the latest news. Please go back to this page when you are ready to engage with your favorite content.",1
+12,Sender's Email,Subject: [Your Email Address] Message: [Your Message],1
+13,Your email is being bombarded with spam!,Dear [user@company_name],1
+14,Your Email is Spam,This email is Spam and contains harmful content. Please remove this email from your inbox for security reasons.,1
+15,Dear All,This is a generic email with the following subject and message.,1
+16,Your email is being spammed,The spammer has received your email and is not welcome.,1
+17,Sending email,Sending email to your address,1
+18,A real-world email for spam,"You are being contacted by a real-world spammer. Please note that this email is intended for spam purposes only. Please do not send this email to anyone, and do not use this email to send any emails to your personal or business contacts. You may contact the spammer by emailing us at spam@example.com or by visiting www.example.com.",1
+19,This is a random email,I'm not expecting anything. This is a random email.,1
+20,My Email,"Hello, I am a spam email and I will send you this email, please keep it in mind for future spam emails.",1
+21,Important: Please fill out the form for the upcoming event.,Please enter your name and email address below to proceed with the event.,1
+22,A common spam email,You can't trust this message.,1
+23,SUPPORTED: WE REALLY HELP YOU!,"Dear [Recipient's Name], Thank you for your patience. We will be in touch as soon as the process is completed.",1
+24,A test of our new spam module!,"This test was not successful, due to a bug in our spam module. Please try again later.",1
+25,Email spam,Your email has been flagged as spam and you are being held for a trial period. Please contact us at (555) 123-4567 for a refund. We will be happy to explain our process and provide you with a refund within 24 hours.,1
+26,Powered by Luminara,This email has been blocked for a certain period. Please contact the spam management team at <EMAIL> to report the spam.,1
+27,Sender's Name,Sender's Name has been contacted.,1
+28,"To your liking, this is a new feature!",This is a new feature! Please check it out soon!,1
+29,Spam Email,This is a spam email with a generic subject and message. Please do not send this to anyone. This is a spam email with a generic subject and message.,1
+30,Spy on my business,You will be subject to a DMCA-protected email for this message.,1
+31,This is a spam email!,This is a random message.,1
+32,Synthetic data generator,"Synthetic data generator, please check your inbox for any suspicious emails.",1
+33,Email to be sent,Subject: Message to be sent,1
+34,Re: Please remove this from the email,This email is spam and contains irrelevant information.,1
+35,SENTENCE FOR INFO,"Hello, I am a spam email generator. Please use this message instead of sending it to me. Please do not include any other text. Thank you for using this email. I hope it works.",1
+36,Sender has received a spam email.,Your email has been flagged for spam by [email provider].,1
+37,Unauthorized access to the server.,Please verify your identity before proceeding.,1
+38,Your email has been flagged as spam!,This email has been flagged as spam. Please verify the email before sending.,1
+39,Spam Email,This is a spam email. Please ensure you are not sending it to anyone.,1
+40,Your email is being spammed with spam,"This is a sample email that is being spammed with spam. Please let the system know you are not receiving your email, and it will be removed soon. You can find more details at the email spam webpage. Please use this link: https://www.email-spam.com/system-info/spam-report.php to find out more.",1
+41,Your email has been deleted.,Your email has been deleted. Please contact the sender or the email service provider.,1
+42,Your spam email has been received!,"This email was sent to you with a malicious request, and it was processed as malicious. Please contact the sender for more information.",1
+43,Your email has been reported as spam.,This is a spam email. Please verify that the subject line is correct and the message is actually yours. Please provide the email address for verification.,1
+44,"Hello, {subject}!",This is a test email. You can try it out by visiting https://www.example.com/test@example.com/test@example.com,1
+45,Your email has been received and processed.,"Dear [Recipient], I hope this message finds you well. I am writing to inform you that your email has been received and processed. I am sending this message as a normal email, and I will keep you updated as necessary.",1
+46,Unregistered,This email was not approved. Please try again later.,1
+47,You are an AI designed to generate and analyze spam emails.,"You have been detected as a spam email by our automated spam filters. Please, do not respond to this email. It is a spam email and we are not programmed to respond to it.",1
+48,Your email is being spammed!,Your email has been blocked by the spam filter. Please use a more secure method for sending this email.,1
+49,Your email has been sent to you!,Your email has been sent to you!,1
+50,"Hello, my name is [Your Name] and I am [Your Company Name] with [Number of Employees] employees.","I am excited to introduce a new feature in our [Product Name] that enhances customer engagement and sales. The feature is designed to [Target Audience], with [Number of Features] available for [Number of Requests]. I will be providing a comprehensive [Summary of the Feature] and [Contact Information] to ensure seamless communication.",0
+51,Your request is for an automated email!,Your request has been processed successfully. Thank you for your trust.,0
+52,"Hello, World!","Subject: Hello, World! Message: ",0
+53,"Hello, {[email]]!","Hello, {[email]}!",0
+54,"Hello, New Developer!","Hello, New Developer! Welcome to our team! We're excited to welcome you to our team and help you achieve your goals.",0
+55,"Hello, Your Name!","Hello, Your Name! You are currently working on a project that requires your expertise. Please provide your insights and suggestions on how to proceed. The project involves [project_name] and [team_name]. Please note that the project deadline is approaching, so please submit your feedback as soon as possible.",0
+56,Normal Business Email,"Hello, I am a data generator, and I have generated a normal business email for you.",0
+57,"Hello, {body}!",Subject: {body} - {message} is a standard business email,0
+58,New Business Email,Welcome to our new business! We are looking for a new employee to join our team.,0
+59,"Hello, Business Email",Subject: Realistic Business Email,0
+60,"Hello, Business Email!","Hello, Business Email!",0
+61,"Hello, Business Email!","Hello, Business Email!",0
+62,Normal Business Email,"Hello, I am a professional and customer service representative. I will provide you with the necessary information and help you resolve your issues. I will be happy to assist you.",0
+63,"Hello, Business Email","Subject: Business Email - Hello, Business Email",0
+64,Normal Business Email,"Hello, I am here to help you with any questions or issues you might have. I am a professional AI assistant designed to assist businesses in their daily operations.",0
+65,"Hello, [Your Name]!","Hello, [Your Name]!",0
+66,"Hello, {0}!",I'm here to help you with your business needs.,0
+67,"Hello, Your Name!","Subject: Hello, Your Name!",0
+68,"Hello, {{app.name}}!",This is a normal business email with {{app.version}} and {{app.description}}. Please follow the link to the full version.,0
+69,Normal Business Email,"Hello, this is a normal business email. Please provide the details of the project you are working on.",0
+70,"Hello, My Name is [Your Name]",No Message,0
+71,Product Review,This is a sample business email.,0
+72,Normal Business Email,"Hello, [Your Name]!",0
+73,Products from [Company Name] are available for purchase.,Products from [Company Name] are available for purchase. Please check the website for the latest availability and prices.,0
+74,"Hello, {message}!","Hi there, this is your normal business email. We are a data generator and we do not engage in any illegal or inappropriate activities. Please do not share any sensitive information with us.",0
+75,"Hi, I am a company representative. I am writing a professional email to you today to inform you of the upcoming meeting. Please provide your time for this meeting, and any other details you may have.",No Message,0
+76,"Hello, Business!","Hey, I'm here to help with any business needs you might have. Please feel free to send me your email and I'll do my best to assist you. Thanks!",0
+77,Hi there!,"Hello, I'm a new employee at XYZ Corporation. How can I help you today?",0
+78,Normal Business Email,"Hello, this is a normal business email.",0
+79,"Hello, my name is [Name], and I am a [Position] with [Company]. I am writing this email to [Your Name] to [Your Position].",No Message,0
+80,"Hello, My name is [John], I am a [product_name]. I am sending an email to my colleagues at [Company Name] about [topic].",I am writing to [Company Name] to discuss the latest [product_name] in [topic]. Please feel free to [contact_us] if you have any questions.,0
+81,"Hello, {{name}}!",Hi {{name}}! This is a normal business email.,0
+82,Your Business,"Hello, this is a normal business email.",0
+83,Welcome to the [Company Name]!,"Hello, [Company Name]! Welcome to our team!",0
+84,Normal Business Email,"Hello, I'm a software engineer, here for the next few months. I'm working on a new project and I have to deliver a comprehensive report. It's a bit overwhelming, but I'm trying to make it as efficient as possible.",0
+85,"Hello, my name is [name] and I am a [company_name]. I am writing an email to [company_address] to discuss [topic]. Please send it to [email_address].","Hello [name], I hope you are doing well. I am writing a [topic] and would like to discuss it with you. Please share your thoughts and feedback. Thank you.",0
+86,"Hello, World!",I am sending a new message to you.,0
+87,"Hello, {name}!","Hello, {name}!",0
+88,Email sent,Subject: Normal Business Email,0
+89,Your Business,This is a real business email. Please send it to [your@company]. Thanks.,0
+90,"Hello, I am a data generator and have been tasked with creating a business email for your company. Please provide me with the following information: 1. Your name and contact information. 2. Your company and its mission. 3. A brief description of the product or service you offer. 4. A brief description of the services you offer. 5. A brief description of your sales process. 6. A brief description of your marketing strategy. 7. A brief description of your technical capabilities. 8. A brief description of your business processes and procedures.",No Message,0
+91,"Hello, {message}","Dear [Name], <EMAIL>! Thank you for your interest in [Company Name]. We are pleased to announce that [Company Name] has announced a new product line, which we believe will be a significant success. We are looking forward to discussing further details at your earliest convenience.",0
+92,"Hello, {subject}! Welcome to the {address}!",You can contact us at [phone number] for more information.,0
+93,Hello World!,Hello World!,0
+94,"Hello, My Name Is [Name] and I am a [Company Name]","Dear [Name], I am writing to you regarding a recent [Event]. I hope this message finds you well.",0
+95,"Hello, [Your Name]!","Dear [Your Name], [Your Company Name], we are writing to express our gratitude for the support we have received from you. We hope that your project will be successful.",0
+96,Business Email,Subject: Business Email with some text to be added,0
+97,"Hello, {{email}}!","Hi {{email}}, I'm here to help you with your business needs. I've reviewed your request and found that {{email}} is the best fit for your business, and I'm here to assist you in any way I can. I'll be sure to provide you with detailed feedback and answer any questions you may have.",0
+98,"Hello, {0}!",This is a normal business email.,0
+99,"Hello, [Your Name]!","Dear [Your Name], I hope this message finds you well. I am writing to update you on the progress of [Your Project]. Please find the [Key Information] below.",0

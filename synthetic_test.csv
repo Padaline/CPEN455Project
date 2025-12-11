@@ -1,0 +1,3 @@
+Index,Subject,Message,Spam/Ham
+0,Your spam email,"Your spam email is being sent to you, but it has been flagged by the spam filter as a legitimate email. Please ensure that the message is not spam by not sending it to anyone else.",1
+1,Error,JSON Parse Error,0

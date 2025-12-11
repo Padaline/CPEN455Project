@@ -33,6 +33,23 @@ from utils.download import _resolve_snapshot_path
 from utils.device import set_device
 from utils.prompt_template import get_prompt
 from utils.logger import avg_logger, avg_acc_logger
+
+class EarlyStopper:
+    def __init__(self, patience=1, min_delta=0):
+        self.patience = patience
+        self.min_delta = min_delta
+        self.counter = 0
+        self.min_validation_loss = float('inf')
+
+    def early_stop(self, validation_loss):
+        if validation_loss < self.min_validation_loss:
+            self.min_validation_loss = validation_loss
+            self.counter = 0
+        elif validation_loss > (self.min_validation_loss + self.min_delta):
+            self.counter += 1
+            if self.counter >= self.patience:
+                return True
+        return False
     
 def get_seq_log_prob(prompts, tokenizer, model, device):
     encoded_batch = tokenizer.encode(
@@ -164,6 +181,7 @@ if __name__ == "__main__":
     # Training hyperparameters
     parser.add_argument("--num_iterations", type=int, default=100)
     parser.add_argument("--learning_rate", type=float, default=1e-5)
+    parser.add_argument("--patience", type=int, default=5, help="Early stopping patience")
     args = parser.parse_args()
 
     load_dotenv()
@@ -222,10 +240,12 @@ if __name__ == "__main__":
         shuffle=False
         )
     
-    optimizer = torch.optim.AdamW(model.parameters(), lr=1e-5)
+    optimizer = torch.optim.AdamW(model.parameters(), lr=args.learning_rate)
     
     if os.path.exists(args.prob_output_folder) == False:
         os.makedirs(args.prob_output_folder)
+
+    early_stopper = EarlyStopper(patience=args.patience)
 
     for iteration in tqdm(range(args.num_iterations), desc="Training"):
                     
@@ -246,11 +266,16 @@ if __name__ == "__main__":
                     val_acc_logger.update(is_correct)
                     val_bpd_logger.update(bpd.item())
 
-                    wandb.log({
-                        "val_avg_bpd": val_bpd_logger.compute_average(),
-                        "val_avg_accuracy": val_acc_logger.compute_accuracy(),
-                        "training_iteration": iteration,
-                        })
+            val_loss = val_bpd_logger.compute_average()
+            wandb.log({
+                "val_avg_bpd": val_loss,
+                "val_avg_accuracy": val_acc_logger.compute_accuracy(),
+                "training_iteration": iteration,
+                })
+            
+            if early_stopper.early_stop(val_loss):
+                print(f"Early stopping triggered at iteration {iteration}")
+                break
                     
         if not is_required_training(args.method):
             break
