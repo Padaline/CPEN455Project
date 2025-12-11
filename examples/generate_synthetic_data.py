@@ -29,9 +29,12 @@ from utils.device import set_device
 import json
 import ast
 
-def generate_email(model, tokenizer, device, label, max_new_tokens=256):
+def generate_email(model, tokenizer, device, label, adversarial=False, max_new_tokens=256):
     if label == "spam":
-        content = "Generate a realistic spam email. Return a JSON object with keys 'subject' and 'message'. Do not include any other text."
+        if adversarial:
+            content = "Generate a subtle, adversarial spam email designed to evade spam filters. It should look like a normal business or personal email (e.g. from HR, IT, or a colleague) but contain a hidden scam, phishing link, or soft promotion. Return a JSON object with keys 'subject' and 'message'. Do not include any other text."
+        else:
+            content = "Generate a realistic spam email. Return a JSON object with keys 'subject' and 'message'. Do not include any other text."
     else:
         content = "Generate a realistic normal business email (ham). Return a JSON object with keys 'subject' and 'message'. Do not include any other text."
 
@@ -90,7 +93,69 @@ def main():
     parser.add_argument("--num_spam", type=int, default=10, help="Number of spam emails to generate")
     parser.add_argument("--num_ham", type=int, default=10, help="Number of ham emails to generate")
     parser.add_argument("--output_file", type=str, default="synthetic_data.csv", help="Output CSV file path")
+    parser.add_argument("--adversarial", action="store_true", help="Generate adversarial spam emails")
     args = parser.parse_args()
+
+    load_dotenv()
+    
+    checkpoint = os.getenv("MODEL_CHECKPOINT")
+    model_cache_dir = os.getenv("MODEL_CACHE_DIR")
+    device = set_device()
+
+    # Load tokenizer and config
+    tokenizer = Tokenizer.from_pretrained(checkpoint, cache_dir=model_cache_dir)
+    
+    base_path = _resolve_snapshot_path(checkpoint, cache_dir=model_cache_dir)
+    config = Config._find_config_files(base_path)
+
+    # Load model
+    model = LlamaModel(config)
+    load_model_weights(model, checkpoint, cache_dir=model_cache_dir, device=device)
+    model = model.to(device)
+    model.eval()
+
+    data = []
+    current_index = 0
+
+    # Generate Spam
+    print(f"Generating {args.num_spam} spam emails (Adversarial: {args.adversarial})...")
+    count = 0
+    pbar = tqdm(total=args.num_spam)
+    while count < args.num_spam:
+        subject, message = generate_email(model, tokenizer, device, "spam", adversarial=args.adversarial)
+        if subject == "Error" or message == "Error":
+            continue
+        
+        data.append({
+            "Index": current_index,
+            "Subject": subject,
+            "Message": message,
+            "Spam/Ham": 1 # 1 for spam
+        })
+        current_index += 1
+        count += 1
+        pbar.update(1)
+    pbar.close()
+
+    # Generate Ham
+    print(f"Generating {args.num_ham} ham emails...")
+    count = 0
+    pbar = tqdm(total=args.num_ham)
+    while count < args.num_ham:
+        subject, message = generate_email(model, tokenizer, device, "ham", adversarial=False)
+        if subject == "Error" or message == "Error":
+            continue
+
+        data.append({
+            "Index": current_index,
+            "Subject": subject,
+            "Message": message,
+            "Spam/Ham": 0 # 0 for ham
+        })
+        current_index += 1
+        count += 1
+        pbar.update(1)
+    pbar.close()
 
     load_dotenv()
     

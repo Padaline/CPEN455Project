@@ -222,6 +222,19 @@ if __name__ == "__main__":
     training_dataset, val_dataset = prepare_subset(train_n_val_dataset, int(0.8 * len(train_n_val_dataset)), ratio_spam=0.5, return_remaining=True)
     test_dataset = CPEN455_2025_W1_Dataset(csv_path=args.test_dataset_path)
 
+    print(f"Training complete. Saving final checkpoint.")
+    CHECKPOINT_DIR = "examples/ckpts"
+    CHECKPOINT_PATH = os.path.join(CHECKPOINT_DIR, "model.ckpt")
+
+    # Create the target directory
+    os.makedirs(CHECKPOINT_DIR, exist_ok=True)
+
+    # Save the model's weights (state dictionary)
+    # NOTE: This saves the weights learned during the last iteration.
+    torch.save(model.state_dict(), CHECKPOINT_PATH)
+    print(f"Checkpoint saved to: {CHECKPOINT_PATH}")
+
+
     training_dataloader = DataLoader(
         training_dataset, 
         batch_size=args.batch_size, 

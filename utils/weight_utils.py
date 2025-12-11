@@ -29,6 +29,22 @@ def load_cached_weights(checkpoint: str, cache_dir: str) -> Optional[Dict[str, t
     Returns:
         State dict if weights found in cache, None otherwise
     """
+    # Check if checkpoint is a local path
+    if os.path.isdir(checkpoint):
+        weights_file = os.path.join(checkpoint, "model.safetensors")
+        if os.path.exists(weights_file):
+            print(f"Loading model weights from checkpoint path: {weights_file}")
+            from safetensors.torch import load_file
+            return load_file(weights_file)
+
+    # Check if cache_dir is the snapshot directory
+    if cache_dir and os.path.isdir(cache_dir):
+        weights_file = os.path.join(cache_dir, "model.safetensors")
+        if os.path.exists(weights_file):
+            print(f"Loading model weights from cache_dir: {weights_file}")
+            from safetensors.torch import load_file
+            return load_file(weights_file)
+
     model_folder = get_model_cache_path(checkpoint, cache_dir)
     
     try:

@@ -27,6 +27,7 @@ from utils.download import _resolve_snapshot_path
 from utils.device import set_device
 from examples.bayes_inverse import save_probs
 
+# /cache/huggingface/transformers/models--HuggingFaceTB--SmolLM2-135M-Instruct/snapshots/12fd25f77366fa6b3b4b768ec3050bf629380bac
 if __name__ == "__main__":
     # random seed for reproducibility
     torch.manual_seed(0)
@@ -60,6 +61,14 @@ if __name__ == "__main__":
     # Load model
     model = LlamaModel(config)
     load_model_weights(model, checkpoint, cache_dir=model_cache_dir, device=device)
+
+    # Load local checkpoint if available
+    local_checkpoint = "examples/ckpts/model.ckpt"
+    if os.path.exists(local_checkpoint):
+        print(f"Loading local checkpoint from {local_checkpoint}")
+        state_dict = torch.load(local_checkpoint, map_location=device)
+        model.load_state_dict(state_dict)
+
     model = model.to(device)
     
     test_dataset = CPEN455_2025_W1_Dataset(csv_path=args.test_dataset_path)
