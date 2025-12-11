@@ -5,3 +5,4 @@ uv run -m examples.bayes_inverse \
 --batch_size 8 \
 --num_iterations 200 \
 --dataset_path combined_dataset.csv
+--learning_rate 3e-6
